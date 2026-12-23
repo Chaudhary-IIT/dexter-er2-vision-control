@@ -1,0 +1,21 @@
+[project]
+name = "er2"
+version = "1.0.0"
+description = "Dexter ER2 simulation, controller design and lab-data analysis"
+requires-python = ">=3.10"
+dependencies = ["numpy>=2.0", "scipy"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+figures = ["matplotlib", "pillow"]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["er2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
