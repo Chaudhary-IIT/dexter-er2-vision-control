@@ -14,7 +14,7 @@ The same design method was first worked out on a nonlinear simulation of all fiv
 |:---:|:---:|
 | <img src="docs/media/arm_demo.gif" width="360" alt="Dexter ER2 moving from its home pose to targets on a sheet"> | <img src="docs/media/simulation.gif" width="360" alt="Simulated arm following a pick-and-place path"> |
 
-[Watch the arm visit all five targets](docs/media/five_targets_2x.mp4) (30 s, 2x speed) · [Read the full report](docs/report.pdf) (12 pages)
+[Download the video of all five targets](docs/media/five_targets_2x.mp4?raw=true) (30 s at 2x speed, 4 MB) · [Read the full report](docs/report.pdf) (12 pages)
 
 ## Results
 
