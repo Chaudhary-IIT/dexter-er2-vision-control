@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6470"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f47230"/></marker></defs>
+<rect width="960" height="330" rx="10" fill="#ffffff"/>
+<rect x="20" y="78" width="86" height="62" rx="7" fill="#f4f5f7" stroke="#d5d9de"/>
+<text x="63.0" y="105.3" text-anchor="middle" fill="#191919" font-weight="600">Target</text>
+<text x="63.0" y="122.3" text-anchor="middle" fill="#5b6470" font-size="12" >x, y, z</text>
+<rect x="134" y="78" width="112" height="62" rx="7" fill="#fdf0e8" stroke="#f3c6a8"/>
+<text x="190.0" y="105.3" text-anchor="middle" fill="#191919" font-weight="600">Correction</text>
+<text x="190.0" y="122.3" text-anchor="middle" fill="#5b6470" font-size="12" >learned map</text>
+<rect x="274" y="78" width="104" height="62" rx="7" fill="#eef4fc" stroke="#b7cfee"/>
+<text x="326.0" y="105.3" text-anchor="middle" fill="#191919" font-weight="600">Kinematics</text>
+<text x="326.0" y="122.3" text-anchor="middle" fill="#5b6470" font-size="12" >inverse, limits</text>
+<rect x="406" y="78" width="92" height="62" rx="7" fill="#eef4fc" stroke="#b7cfee"/>
+<text x="452.0" y="105.3" text-anchor="middle" fill="#191919" font-weight="600">Path</text>
+<text x="452.0" y="122.3" text-anchor="middle" fill="#5b6470" font-size="12" >quintic</text>
+<circle cx="545" cy="109.0" r="13" fill="#fff" stroke="#5b6470" stroke-width="1.6"/><path d="M539 109.0H551M545 103.0V115.0" stroke="#5b6470" stroke-width="1.6"/>
+<rect x="590" y="66" width="142" height="86" rx="7" fill="#eef4fc" stroke="#b7cfee"/>
+<text x="661.0" y="96.8" text-anchor="middle" fill="#191919" font-weight="600">PI loop, 10 Hz</text>
+<text x="661.0" y="113.8" text-anchor="middle" fill="#5b6470" font-size="12" >freeze, anti-windup,</text>
+<text x="661.0" y="130.8" text-anchor="middle" fill="#5b6470" font-size="12" >rate limit, latch</text>
+<circle cx="775" cy="109.0" r="13" fill="#fff" stroke="#5b6470" stroke-width="1.6"/><path d="M769 109.0H781M775 103.0V115.0" stroke="#5b6470" stroke-width="1.6"/>
+<rect x="822" y="78" width="118" height="62" rx="7" fill="#f4f5f7" stroke="#d5d9de"/>
+<text x="881.0" y="105.3" text-anchor="middle" fill="#191919" font-weight="600">Servos + arm</text>
+<text x="881.0" y="122.3" text-anchor="middle" fill="#5b6470" font-size="12" >0.2 s, gear play</text>
+<path d="M106 109.0 L134 109.0" fill="none" stroke="#5b6470" stroke-width="1.6"  marker-end="url(#a)"/>
+<path d="M246 109.0 L274 109.0" fill="none" stroke="#5b6470" stroke-width="1.6"  marker-end="url(#a)"/>
+<path d="M378 109.0 L406 109.0" fill="none" stroke="#5b6470" stroke-width="1.6"  marker-end="url(#a)"/>
+<path d="M498 109.0 L532 109.0" fill="none" stroke="#5b6470" stroke-width="1.6"  marker-end="url(#a)"/>
+<path d="M558 109.0 L590 109.0" fill="none" stroke="#5b6470" stroke-width="1.6"  marker-end="url(#a)"/>
+<path d="M732 109.0 L762 109.0" fill="none" stroke="#5b6470" stroke-width="1.6"  marker-end="url(#a)"/>
+<path d="M788 109.0 L822 109.0" fill="none" stroke="#5b6470" stroke-width="1.6"  marker-end="url(#a)"/>
+<path d="M452 78 L452 34 L775 34 L775 96.0" fill="none" stroke="#5b6470" stroke-width="1.6"  marker-end="url(#a)"/>
+<text x="613" y="26" text-anchor="middle" fill="#5b6470" font-size="12">feedforward</text>
+<rect x="822" y="192" width="118" height="54" rx="7" fill="#f4f5f7" stroke="#d5d9de"/>
+<text x="881.0" y="215.3" text-anchor="middle" fill="#191919" font-weight="600">Webcam</text>
+<text x="881.0" y="232.3" text-anchor="middle" fill="#5b6470" font-size="12" >side view</text>
+<rect x="590" y="192" width="142" height="54" rx="7" fill="#eef4fc" stroke="#b7cfee"/>
+<text x="661.0" y="215.3" text-anchor="middle" fill="#191919" font-weight="600">Marker tracking</text>
+<text x="661.0" y="232.3" text-anchor="middle" fill="#5b6470" font-size="12" >HSV, link lengths</text>
+<path d="M881 140 L881 192" fill="none" stroke="#5b6470" stroke-width="1.6"  marker-end="url(#a)"/>
+<path d="M822 219 L732 219" fill="none" stroke="#5b6470" stroke-width="1.6"  marker-end="url(#a)"/>
+<path d="M590 219 L545 219 L545 122.0" fill="none" stroke="#5b6470" stroke-width="1.6"  marker-end="url(#a)"/>
+<text x="556" y="139.0" text-anchor="start" fill="#191919" font-size="12">−</text>
+<text x="536" y="176" text-anchor="end" fill="#5b6470" font-size="12">joint angles</text>
+<path d="M908 140V160" stroke="none"/>
+<path d="M940 127.0 L951 127.0 L951 290 L190 290 L190 140" fill="none" stroke="#f47230" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#b)"/>
+<text x="420" y="281" text-anchor="middle" fill="#a8481a" font-size="12">tip offset at a few taught spots, between runs</text>
+</svg>
