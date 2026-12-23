@@ -15,6 +15,19 @@ The card only listens to the vendor GUI; frames sent from MATLAB directly to the
 
 Markers go on the side of the arm: shoulder pivot, elbow pivot, wrist pivot, gripper. A marker that is off its pivot shows up as cross-talk, which `hw02_marker_setup` measures. The camera stands side-on, 50 to 70 cm away, and must not be moved after calibration. Keep the light constant.
 
+## Pre-run checklist
+
+Before starting a hardware experiment, verify the following:
+
+- Confirm that the 5 V servo supply and USB connection are secure.
+- Ensure the camera is positioned 50–70 cm from the arm.
+- Check that all four coloured markers are clearly visible.
+- Verify that the lighting is consistent and the camera has not moved since calibration.
+- Keep the arm's movement area clear of obstacles.
+- Keep the power switch accessible throughout the experiment.
+
+Run `hw01_camera_check` and `hw02_marker_setup` before proceeding with the control experiments.
+
 ## Procedure
 
 Start every session with `cd hardware` and `addpath lib drivers`.
