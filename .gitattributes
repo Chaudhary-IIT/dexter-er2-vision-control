@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.m linguist-language=MATLAB
+*.csv -diff
+*.pdf binary
+*.png binary
+*.jpg binary
+*.gif binary
+*.mp4 binary
