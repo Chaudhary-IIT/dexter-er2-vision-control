@@ -7,7 +7,7 @@ The same steps were used twice: on a simulated arm with all five joints, and on 
 Each joint is a servo with its own saturated position loop. In the simulation it is
 
 $$
-\tau_m\dot\omega = \omega_{nl}\,\mathrm{sat}\big(k\,\mathrm{dz}(u_d-\theta)\big)-\omega+g(\theta)+\sum_j K_{ij}\,\omega_j+d,\qquad \dot\theta=\omega
+\tau_m\dot\omega = \omega_{nl} \mathrm{sat}\big(k \mathrm{dz}(u_d-\theta)\big)-\omega+g(\theta)+\sum_j K_{ij} \omega_j+d,\qquad \dot\theta=\omega
 $$
 
 with a 0.25° deadband, 280 to 360 °/s slew speed, gravity, coupling between joints, 30 ms transport delay, 0.1° command steps and 0.15° sensor noise.
@@ -38,8 +38,8 @@ One controller for every joint, only the numbers change:
 
 $$
 \begin{aligned}
-e_f[k] &= \alpha\,e_f[k-1]+(1-\alpha)(r[k]-y[k])\\
-u[k] &= u_{ff}[k]+K_p e_f[k]+x[k]+K_d\,\frac{e_f[k]-e_f[k-1]}{T_s}\\
+e_f[k] &= \alpha e_f[k-1]+(1-\alpha)(r[k]-y[k])\\
+u[k] &= u_{ff}[k]+K_p e_f[k]+x[k]+K_d \frac{e_f[k]-e_f[k-1]}{T_s}\\
 v[k] &= \mathrm{sat}\big(v[k-1]+\mathrm{clip}_{\pm RT_s}(u[k]-v[k-1])\big)\\
 x[k+1] &= x[k]+T_s\Big(K_i e_f[k]+\frac{v[k]-u[k]}{T_t}\Big)
 \end{aligned}
