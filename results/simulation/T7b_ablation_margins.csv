@@ -1,0 +1,16 @@
+case,joint,PM_deg,GM_dB,Ms,sigma_u_noise_deg
+final,J1 Base,73.0876,12.7545,1.39451,0.0444947
+final,J2 Shoulder,69.5475,14.1452,1.39653,0.0477913
+final,J3 Elbow,70.7675,13.0558,1.39214,0.0460654
+final,J4 Wrist pitch,69.1708,12.5713,1.39392,0.0452079
+final,J5 Wrist roll,71.1649,12.0847,1.39964,0.0460906
+no filter,J1 Base,77.7201,15.4372,1.33686,0.0767202
+no filter,J2 Shoulder,74.0311,22.9646,1.32053,0.0969914
+no filter,J3 Elbow,76.0021,15.3309,1.32393,0.0812715
+no filter,J4 Wrist pitch,75.4069,12.9771,1.33864,0.0624797
+no filter,J5 Wrist roll,77.7085,11.9717,1.37305,0.0535432
+no derivative,J1 Base,72.5038,9.34093,1.57104,0.0391834
+no derivative,J2 Shoulder,68.5082,8.58122,1.65163,0.0355525
+no derivative,J3 Elbow,69.9084,9.47693,1.57138,0.0403033
+no derivative,J4 Wrist pitch,68.6548,10.6423,1.4828,0.0444064
+no derivative,J5 Wrist roll,71.1649,12.0847,1.39964,0.0460906

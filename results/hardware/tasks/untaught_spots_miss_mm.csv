@@ -1,0 +1,10 @@
+d_mm,y_mm,base_approach,miss_mm
+55,30,direct,10
+60,-10,direct,3
+80,25,direct,15
+80,25,one_sided,7.1
+80,25,one_sided,5.4
+80,25,one_sided,5.0
+80,-25,one_sided,8.1
+80,-25,one_sided,6.4
+80,-25,one_sided,6.4

@@ -1,0 +1,13 @@
+case,joint,rms_track_deg,max_track_deg,final_err_deg,cmd_TV_deg,cmd_changes_per_s,peak_speed_deg_s
+S3 final,J1 Base,0.106105,0.484069,0.0712238,193.6,32.3636,71.3286
+S3 final,J2 Shoulder,0.461935,1.98405,0.0551601,125.6,31.3636,54.9648
+S3 final,J3 Elbow,0.285396,1.1975,0.0641555,89.4,30.4545,61.1713
+S3 final,J4 Wrist pitch,0.137669,0.75876,0.0579938,106.3,26.1818,77.3735
+S3 final,J5 Wrist roll,0.0842507,0.381096,0.056075,126.8,21.9091,72.4404
+S3 final,end-effector,5.19795,21.7718,,,,
+S3 initial,J1 Base,0.766674,2.54498,0.076118,198.4,31.2727,77.1899
+S3 initial,J2 Shoulder,1.02217,2.77184,0.164509,136.3,29.7273,62.823
+S3 initial,J3 Elbow,0.650969,2.72006,0.10636,92.9,27,69.8394
+S3 initial,J4 Wrist pitch,0.570237,2.32823,0.0653056,112.8,26.0909,85.588
+S3 initial,J5 Wrist roll,0.35762,1.17583,0.00637581,131.1,23.7273,76.9496
+S3 initial,end-effector,12.0079,38.8808,,,,
